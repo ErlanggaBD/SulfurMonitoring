@@ -1,0 +1,253 @@
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -118.00 dBm | SNR: -13.75 dB
+[SX1262-RX] Receive error: -7
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -114.00 dBm | SNR: -14.50 dB
+[1;31mE (959410) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (959410) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (959410) task_wdt: Tasks currently running:[0m
+[1;31mE (959410) task_wdt: CPU 0: main[0m
+[1;31mE (959410) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (959410) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x420126B0:0x3FC9C030 0x4200EC6D:0x3FC9C050 0x4200A091:0x3FC9C070 0x4200B1D6:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x420126b0: perimanGetTypeName at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/esp32-hal-periman.c:25--- 0x4200ec6d: SX126x::calculateTimeOnAir(ModemType_t, DataRate_t, PacketConfig_t, unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:835--- 0x4200a091: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:797--- 0x4200b1d6: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[1;31mE (968102) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (968102) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (968102) task_wdt: Tasks currently running:[0m
+[1;31mE (968102) task_wdt: CPU 0: main[0m
+[1;31mE (968102) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (968102) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4005690F:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4005690f: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Receive error: -7
+[1;31mE (977642) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (977642) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (977642) task_wdt: Tasks currently running:[0m
+[1;31mE (977642) task_wdt: CPU 0: main[0m
+[1;31mE (977642) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (977642) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x40056947:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x40056947: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -114.00 dBm | SNR: -11.25 dB
+[1;31mE (988191) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (988191) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (988191) task_wdt: Tasks currently running:[0m
+[1;31mE (988191) task_wdt: CPU 0: main[0m
+[1;31mE (988191) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (988191) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x40056947:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x40056947: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[1;31mE (996884) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (996884) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (996884) task_wdt: Tasks currently running:[0m
+[1;31mE (996884) task_wdt: CPU 0: main[0m
+[1;31mE (996884) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (996884) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x40056947:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x40056947: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -117.00 dBm | SNR: -13.75 dB
+[1;31mE (1004156) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1004156) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1004156) task_wdt: Tasks currently running:[0m
+[1;31mE (1004156) task_wdt: CPU 0: main[0m
+[1;31mE (1004156) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1004156) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x40056970:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x40056970: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -116.00 dBm | SNR: -12.50 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -116.00 dBm | SNR: -13.50 dB
+[1;31mE (1013644) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1013644) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1013644) task_wdt: Tasks currently running:[0m
+[1;31mE (1013644) task_wdt: CPU 0: main[0m
+[1;31mE (1013644) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1013644) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x40380C21:0x3FC9C030 0x4200EDCA:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x40380c21: spimem_flash_ll_set_wait_idle_dummy_phase at C:/Espressif/frameworks/esp-idf-v5.5.1/components/hal/esp32s3/include/hal/spimem_flash_ll.h:292--- (inlined by) spi_flash_hal_setup_auto_suspend_mode at C:/Espressif/frameworks/esp-idf-v5.5.1/components/hal/spi_flash_hal_iram.c:151--- 0x4200edca: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:891--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -118.00 dBm | SNR: -15.00 dB
+[1;31mE (1026598) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1026598) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1026598) task_wdt: Tasks currently running:[0m
+[1;31mE (1026598) task_wdt: CPU 0: main[0m
+[1;31mE (1026598) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1026598) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x40380C21:0x3FC9C030 0x4200EDCA:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x40380c21: spimem_flash_ll_set_wait_idle_dummy_phase at C:/Espressif/frameworks/esp-idf-v5.5.1/components/hal/esp32s3/include/hal/spimem_flash_ll.h:292--- (inlined by) spi_flash_hal_setup_auto_suspend_mode at C:/Espressif/frameworks/esp-idf-v5.5.1/components/hal/spi_flash_hal_iram.c:151--- 0x4200edca: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:891--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Receive error: -7
+[1;31mE (1033132) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1033132) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1033132) task_wdt: Tasks currently running:[0m
+[1;31mE (1033132) task_wdt: CPU 0: main[0m
+[1;31mE (1033132) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1033132) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4005690F:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4005690f: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Receive error: -7
+[SX1262-RX] Receive error: -7
+[1;31mE (1047297) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1047297) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1047297) task_wdt: Tasks currently running:[0m
+[1;31mE (1047297) task_wdt: CPU 0: main[0m
+[1;31mE (1047297) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1047297) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4200B1AE:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4200b1ae: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1886--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -116.00 dBm | SNR: -12.50 dB
+[1;31mE (1060554) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1060554) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1060554) task_wdt: Tasks currently running:[0m
+[1;31mE (1060554) task_wdt: CPU 0: main[0m
+[1;31mE (1060554) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1060554) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4005690F:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4005690f: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -116.00 dBm | SNR: -12.00 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -115.00 dBm | SNR: -11.75 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -115.00 dBm | SNR: -13.25 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -117.00 dBm | SNR: -14.00 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -118.00 dBm | SNR: -13.75 dB
+[SX1262-RX] Receive error: -7
+[1;31mE (1085765) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1085765) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1085765) task_wdt: Tasks currently running:[0m
+[1;31mE (1085765) task_wdt: CPU 0: main[0m
+[1;31mE (1085765) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1085765) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x40056947:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x40056947: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Listening...
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -118.00 dBm | SNR: -14.00 dB
+[1;31mE (1096553) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1096553) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1096553) task_wdt: Tasks currently running:[0m
+[1;31mE (1096553) task_wdt: CPU 0: main[0m
+[1;31mE (1096553) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1096553) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4200EC68:0x3FC9C050 0x4200A091:0x3FC9C070 0x4200B1D6:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4200ec68: SX126x::calculateTimeOnAir(ModemType_t, DataRate_t, PacketConfig_t, unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:835--- 0x4200a091: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:797--- 0x4200b1d6: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Receive error: -7
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -115.00 dBm | SNR: -10.75 dB
+[1;31mE (1106712) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1106712) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1106712) task_wdt: Tasks currently running:[0m
+[1;31mE (1106712) task_wdt: CPU 0: main[0m
+[1;31mE (1106712) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1106712) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4005690F:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4005690f: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -114.00 dBm | SNR: -11.00 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -118.00 dBm | SNR: -13.00 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -116.00 dBm | SNR: -10.50 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -118.00 dBm | SNR: -12.25 dB
+[1;31mE (1122363) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1122363) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1122363) task_wdt: Tasks currently running:[0m
+[1;31mE (1122363) task_wdt: CPU 0: main[0m
+[1;31mE (1122363) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1122363) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x40056970:0x3FC9C030 0x4200EDD5:0x3FC9C050 0x4200A043:0x3FC9C070 0x4200B1C2:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x40056970: __udivdi3 in ROM--- 0x4200edd5: SX126x::getTimeOnAir(unsigned int) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/radiolib/src/modules/SX126x/SX126x.cpp:892--- 0x4200a043: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:796--- 0x4200b1c2: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1889--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -119.00 dBm | SNR: -15.00 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -117.00 dBm | SNR: -12.75 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -117.00 dBm | SNR: -11.25 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -116.00 dBm | SNR: -13.50 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -117.00 dBm | SNR: -13.25 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -116.00 dBm | SNR: -14.25 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -118.00 dBm | SNR: -13.75 dB
+[1;31mE (1152403) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1152403) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1152403) task_wdt: Tasks currently running:[0m
+[1;31mE (1152403) task_wdt: CPU 0: main[0m
+[1;31mE (1152403) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1152403) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4200B1AE:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4200b1ae: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1886--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Receive error: -7
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -117.00 dBm | SNR: -16.25 dB
+[1;31mE (1161715) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1161715) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1161715) task_wdt: Tasks currently running:[0m
+[1;31mE (1161715) task_wdt: CPU 0: main[0m
+[1;31mE (1161715) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1161715) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4200B1AE:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4200b1ae: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1886--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -115.00 dBm | SNR: -12.25 dB
+[1;31mE (1170317) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (1170317) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (1170317) task_wdt: Tasks currently running:[0m
+[1;31mE (1170317) task_wdt: CPU 0: main[0m
+[1;31mE (1170317) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (1170317) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4201498A:0x3FC966A0 0x42014DA0:0x3FC966C0 0x40376D81:0x3FC966F0 0x4200B1AE:0x3FC9C090 0x4200A2DC:0x3FC9C0C0 0x4202C280:0x3FC9C210 0x4037BA19:0x3FC9C240
+--- 0x4201498a: HardwareSerial::begin(unsigned long, unsigned long, signed char, signed char, bool, unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/HardwareSerial.cpp:335--- 0x42014da0: Print::printNumber(unsigned long, unsigned char) at C:/Users/Erlangga/Documents/SulfurStas/Belerang/components/arduino-esp32/cores/esp32/Print.cpp:265--- 0x40376d81: _xt_coproc_exc at C:/Espressif/frameworks/esp-idf-v5.5.1/components/xtensa/xtensa_vectors.S:1143--- 0x4200b1ae: uart_driver_install at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:1886--- 0x4200a2dc: uart_set_pin at C:/Espressif/frameworks/esp-idf-v5.5.1/components/esp_driver_uart/src/uart.c:893--- 0x4202c280: _svfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1536--- 0x4037ba19: prvTaskExitCriticalSafeSMPOnly at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/esp_additions/include/esp_private/freertos_idf_additions_priv.h:93--- (inlined by) prvNotifyQueueSetContainer at C:/Espressif/frameworks/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/queue.c:3416
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -114.00 dBm | SNR: -14.50 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -117.00 dBm | SNR: -13.00 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -112.00 dBm | SNR: -12.00 dB
+[SX1262-RX] Received: L
+[SX1262-RX] RSSI: -116.00 dBm | SNR: -14.50 dB

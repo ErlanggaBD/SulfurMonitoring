@@ -1,0 +1,4329 @@
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 28.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 21.33 *C
+Param 4 (Hum) : 76.61 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 565.000
+Param 2 (H2S) : 287.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 84.36 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 20.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 21.33 *C
+Param 4 (Hum) : 76.61 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 647.000
+Param 2 (H2S) : 287.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 20.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 21.12 *C
+Param 4 (Hum) : 76.35 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 647.000
+Param 2 (H2S) : 341.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 20.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 21.12 *C
+Param 4 (Hum) : 76.35 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 647.000
+Param 2 (H2S) : 341.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 21.12 *C
+Param 4 (Hum) : 76.35 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 725.000
+Param 2 (H2S) : 390.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 21.12 *C
+Param 4 (Hum) : 76.35 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 725.000
+Param 2 (H2S) : 390.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 21.12 *C
+Param 4 (Hum) : 76.35 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 812.000
+Param 2 (H2S) : 429.000
+Param 3 (Temp): 20.50 *C
+Param 4 (Hum) : 86.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 21.00 *C
+Param 4 (Hum) : 76.48 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 812.000
+Param 2 (H2S) : 429.000
+Param 3 (Temp): 20.50 *C
+Param 4 (Hum) : 86.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 21.00 *C
+Param 4 (Hum) : 76.48 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 812.000
+Param 2 (H2S) : 429.000
+Param 3 (Temp): 20.50 *C
+Param 4 (Hum) : 86.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 21.00 *C
+Param 4 (Hum) : 76.48 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -78.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 877.000
+Param 2 (H2S) : 414.000
+Param 3 (Temp): 20.50 *C
+Param 4 (Hum) : 86.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 21.00 *C
+Param 4 (Hum) : 76.48 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -79.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 877.000
+Param 2 (H2S) : 414.000
+Param 3 (Temp): 20.50 *C
+Param 4 (Hum) : 86.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 21.00 *C
+Param 4 (Hum) : 76.48 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 861.000
+Param 2 (H2S) : 382.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 83.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.93 *C
+Param 4 (Hum) : 78.59 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -75.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 861.000
+Param 2 (H2S) : 382.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 83.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 15.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.93 *C
+Param 4 (Hum) : 78.59 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 861.000
+Param 2 (H2S) : 355.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 83.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 23.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.93 *C
+Param 4 (Hum) : 78.59 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 799.000
+Param 2 (H2S) : 355.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 83.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 23.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.93 *C
+Param 4 (Hum) : 78.59 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 799.000
+Param 2 (H2S) : 322.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 83.96 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 23.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.93 *C
+Param 4 (Hum) : 78.59 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 744.000
+Param 2 (H2S) : 322.000
+Param 3 (Temp): 20.38 *C
+Param 4 (Hum) : 83.46 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 26.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.88 *C
+Param 4 (Hum) : 79.59 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 744.000
+Param 2 (H2S) : 270.000
+Param 3 (Temp): 20.38 *C
+Param 4 (Hum) : 83.46 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 31.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.88 *C
+Param 4 (Hum) : 79.59 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 665.000
+Param 2 (H2S) : 217.000
+Param 3 (Temp): 20.38 *C
+Param 4 (Hum) : 83.46 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 31.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.88 *C
+Param 4 (Hum) : 79.59 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 665.000
+Param 2 (H2S) : 217.000
+Param 3 (Temp): 20.38 *C
+Param 4 (Hum) : 83.46 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 31.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.88 *C
+Param 4 (Hum) : 79.59 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 552.000
+Param 2 (H2S) : 168.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 80.39 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 552.000
+Param 2 (H2S) : 168.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 80.39 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 552.000
+Param 2 (H2S) : 124.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 80.39 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 455.000
+Param 2 (H2S) : 124.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 28.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 80.39 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 455.000
+Param 2 (H2S) : 95.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 28.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 80.39 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 455.000
+Param 2 (H2S) : 95.000
+Param 3 (Temp): 20.46 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 57.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.03 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 361.000
+Param 2 (H2S) : 95.000
+Param 3 (Temp): 20.46 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -70.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 57.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.03 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 361.000
+Param 2 (H2S) : 89.000
+Param 3 (Temp): 20.46 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 57.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.03 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 293.000
+Param 2 (H2S) : 89.000
+Param 3 (Temp): 20.46 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 65.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.03 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 293.000
+Param 2 (H2S) : 79.000
+Param 3 (Temp): 20.46 *C
+Param 4 (Hum) : 82.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 65.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.03 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 293.000
+Param 2 (H2S) : 79.000
+Param 3 (Temp): 20.54 *C
+Param 4 (Hum) : 82.82 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.52 *C
+Param 4 (Hum) : 80.77 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 12.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 262.000
+Param 2 (H2S) : 70.000
+Param 3 (Temp): 20.54 *C
+Param 4 (Hum) : 82.82 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.52 *C
+Param 4 (Hum) : 80.77 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 262.000
+Param 2 (H2S) : 70.000
+Param 3 (Temp): 20.54 *C
+Param 4 (Hum) : 82.82 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.52 *C
+Param 4 (Hum) : 80.77 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 233.000
+Param 2 (H2S) : 65.000
+Param 3 (Temp): 20.54 *C
+Param 4 (Hum) : 82.82 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.52 *C
+Param 4 (Hum) : 80.77 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 233.000
+Param 2 (H2S) : 65.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.72 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.52 *C
+Param 4 (Hum) : 80.77 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 233.000
+Param 2 (H2S) : 60.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.72 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.48 *C
+Param 4 (Hum) : 80.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 206.000
+Param 2 (H2S) : 60.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.72 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.48 *C
+Param 4 (Hum) : 80.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 206.000
+Param 2 (H2S) : 57.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.72 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.48 *C
+Param 4 (Hum) : 80.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 193.000
+Param 2 (H2S) : 57.000
+Param 3 (Temp): 20.62 *C
+Param 4 (Hum) : 82.72 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 65.000
+Param 2 (H2S) : 28.000
+Param 3 (Temp): 20.48 *C
+Param 4 (Hum) : 80.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 193.000
+Param 2 (H2S) : 56.000
+Param 3 (Temp): 20.71 *C
+Param 4 (Hum) : 82.52 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 65.000
+Param 2 (H2S) : 28.000
+Param 3 (Temp): 20.48 *C
+Param 4 (Hum) : 80.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 193.000
+Param 2 (H2S) : 56.000
+Param 3 (Temp): 20.71 *C
+Param 4 (Hum) : 82.52 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 60.000
+Param 2 (H2S) : 28.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 79.46 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 186.000
+Param 2 (H2S) : 53.000
+Param 3 (Temp): 20.71 *C
+Param 4 (Hum) : 82.52 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 60.000
+Param 2 (H2S) : 28.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 79.46 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 186.000
+Param 2 (H2S) : 53.000
+Param 3 (Temp): 20.71 *C
+Param 4 (Hum) : 82.52 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 60.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 79.46 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 178.000
+Param 2 (H2S) : 53.000
+Param 3 (Temp): 20.71 *C
+Param 4 (Hum) : 82.52 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 60.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 79.46 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 178.000
+Param 2 (H2S) : 47.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 82.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 60.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 80.97 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 178.000
+Param 2 (H2S) : 47.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 82.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 60.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 80.97 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 170.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 82.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 52.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 80.97 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 170.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 82.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 52.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 80.97 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 159.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.79 *C
+Param 4 (Hum) : 82.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 80.97 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 159.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.90 *C
+Param 4 (Hum) : 81.98 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 159.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.90 *C
+Param 4 (Hum) : 81.98 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 151.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.90 *C
+Param 4 (Hum) : 81.98 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 39.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 151.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.90 *C
+Param 4 (Hum) : 81.98 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 39.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 151.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.90 *C
+Param 4 (Hum) : 81.98 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 144.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.95 *C
+Param 4 (Hum) : 81.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.30 *C
+Param 4 (Hum) : 81.21 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 144.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.95 *C
+Param 4 (Hum) : 81.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.30 *C
+Param 4 (Hum) : 81.21 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 138.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.95 *C
+Param 4 (Hum) : 81.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.30 *C
+Param 4 (Hum) : 81.21 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 138.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.95 *C
+Param 4 (Hum) : 81.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.30 *C
+Param 4 (Hum) : 81.21 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -78.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 138.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.95 *C
+Param 4 (Hum) : 81.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.30 *C
+Param 4 (Hum) : 81.21 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 136.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 21.05 *C
+Param 4 (Hum) : 81.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.24 *C
+Param 4 (Hum) : 81.30 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 136.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 21.05 *C
+Param 4 (Hum) : 81.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.24 *C
+Param 4 (Hum) : 81.30 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 131.000
+Param 2 (H2S) : 37.000
+Param 3 (Temp): 21.05 *C
+Param 4 (Hum) : 81.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.24 *C
+Param 4 (Hum) : 81.30 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -78.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 131.000
+Param 2 (H2S) : 37.000
+Param 3 (Temp): 21.05 *C
+Param 4 (Hum) : 81.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.24 *C
+Param 4 (Hum) : 81.30 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 131.000
+Param 2 (H2S) : 37.000
+Param 3 (Temp): 21.05 *C
+Param 4 (Hum) : 81.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.24 *C
+Param 4 (Hum) : 81.30 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 125.000
+Param 2 (H2S) : 37.000
+Param 3 (Temp): 21.10 *C
+Param 4 (Hum) : 81.74 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 34.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.21 *C
+Param 4 (Hum) : 81.91 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 125.000
+Param 2 (H2S) : 37.000
+Param 3 (Temp): 21.10 *C
+Param 4 (Hum) : 81.74 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 34.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.21 *C
+Param 4 (Hum) : 81.91 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 123.000
+Param 2 (H2S) : 37.000
+Param 3 (Temp): 21.10 *C
+Param 4 (Hum) : 81.74 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 34.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.21 *C
+Param 4 (Hum) : 81.91 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 123.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 21.10 *C
+Param 4 (Hum) : 81.74 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 34.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.21 *C
+Param 4 (Hum) : 81.91 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 123.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 21.10 *C
+Param 4 (Hum) : 81.74 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 34.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.21 *C
+Param 4 (Hum) : 81.91 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 117.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 21.19 *C
+Param 4 (Hum) : 80.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 39.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.25 *C
+Param 4 (Hum) : 83.81 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 117.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 21.19 *C
+Param 4 (Hum) : 80.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 39.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.25 *C
+Param 4 (Hum) : 83.81 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 112.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.19 *C
+Param 4 (Hum) : 80.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 49.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.25 *C
+Param 4 (Hum) : 83.81 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 112.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.19 *C
+Param 4 (Hum) : 80.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 49.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.25 *C
+Param 4 (Hum) : 83.81 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 112.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.19 *C
+Param 4 (Hum) : 80.84 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 49.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.25 *C
+Param 4 (Hum) : 83.81 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 112.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.27 *C
+Param 4 (Hum) : 80.80 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 57.000
+Param 2 (H2S) : 28.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 84.07 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -78.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 112.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.27 *C
+Param 4 (Hum) : 80.80 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 57.000
+Param 2 (H2S) : 28.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 84.07 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 112.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.27 *C
+Param 4 (Hum) : 80.80 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 65.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 84.07 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 110.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.27 *C
+Param 4 (Hum) : 80.80 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 65.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 84.07 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 110.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.27 *C
+Param 4 (Hum) : 80.80 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 65.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 84.07 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 107.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.34 *C
+Param 4 (Hum) : 81.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 81.77 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 107.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.34 *C
+Param 4 (Hum) : 81.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 81.77 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 107.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.34 *C
+Param 4 (Hum) : 81.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 70.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 81.77 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -78.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 102.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.34 *C
+Param 4 (Hum) : 81.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 12.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 73.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 81.77 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 102.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.34 *C
+Param 4 (Hum) : 81.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 73.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 81.77 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -78.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.39 *C
+Param 4 (Hum) : 80.40 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 75.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.34 *C
+Param 4 (Hum) : 83.07 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.39 *C
+Param 4 (Hum) : 80.40 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 75.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 20.34 *C
+Param 4 (Hum) : 83.07 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.39 *C
+Param 4 (Hum) : 80.40 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 75.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 20.34 *C
+Param 4 (Hum) : 83.07 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -78.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.39 *C
+Param 4 (Hum) : 80.40 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 86.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 20.34 *C
+Param 4 (Hum) : 83.07 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.39 *C
+Param 4 (Hum) : 80.40 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 86.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 20.34 *C
+Param 4 (Hum) : 83.07 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.46 *C
+Param 4 (Hum) : 80.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 86.28 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.46 *C
+Param 4 (Hum) : 80.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 86.28 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.46 *C
+Param 4 (Hum) : 80.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 86.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.46 *C
+Param 4 (Hum) : 80.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 107.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 86.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.46 *C
+Param 4 (Hum) : 80.00 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 107.000
+Param 2 (H2S) : 37.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 86.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 115.000
+Param 2 (H2S) : 37.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 87.18 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 115.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 87.18 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 115.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 87.18 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 120.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 87.18 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 120.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.41 *C
+Param 4 (Hum) : 87.18 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.60 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 120.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 21.60 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 128.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 96.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.60 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 128.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.60 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 131.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.60 *C
+Param 4 (Hum) : 79.86 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 131.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 20.44 *C
+Param 4 (Hum) : 85.28 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 21.65 *C
+Param 4 (Hum) : 79.67 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 131.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 21.65 *C
+Param 4 (Hum) : 79.67 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 131.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 99.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 21.65 *C
+Param 4 (Hum) : 79.67 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 131.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 110.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 21.65 *C
+Param 4 (Hum) : 79.67 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 123.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 110.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 21.65 *C
+Param 4 (Hum) : 79.67 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 123.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.39 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 110.000
+Param 2 (H2S) : 43.000
+Param 3 (Temp): 21.64 *C
+Param 4 (Hum) : 80.17 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 123.000
+Param 2 (H2S) : 40.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 82.97 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 120.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 21.64 *C
+Param 4 (Hum) : 80.17 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 107.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 82.97 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 120.000
+Param 2 (H2S) : 46.000
+Param 3 (Temp): 21.64 *C
+Param 4 (Hum) : 80.17 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 107.000
+Param 2 (H2S) : 36.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 82.97 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 136.000
+Param 2 (H2S) : 50.000
+Param 3 (Temp): 21.64 *C
+Param 4 (Hum) : 80.17 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 91.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 82.97 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 136.000
+Param 2 (H2S) : 50.000
+Param 3 (Temp): 21.64 *C
+Param 4 (Hum) : 80.17 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 91.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 82.97 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 136.000
+Param 2 (H2S) : 60.000
+Param 3 (Temp): 21.58 *C
+Param 4 (Hum) : 81.16 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 91.000
+Param 2 (H2S) : 33.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 159.000
+Param 2 (H2S) : 60.000
+Param 3 (Temp): 21.58 *C
+Param 4 (Hum) : 81.16 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 73.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 159.000
+Param 2 (H2S) : 67.000
+Param 3 (Temp): 21.58 *C
+Param 4 (Hum) : 81.16 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 73.000
+Param 2 (H2S) : 30.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 178.000
+Param 2 (H2S) : 67.000
+Param 3 (Temp): 21.58 *C
+Param 4 (Hum) : 81.16 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 73.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 178.000
+Param 2 (H2S) : 72.000
+Param 3 (Temp): 21.58 *C
+Param 4 (Hum) : 81.16 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 57.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.37 *C
+Param 4 (Hum) : 83.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 178.000
+Param 2 (H2S) : 72.000
+Param 3 (Temp): 21.53 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 57.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 83.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 193.000
+Param 2 (H2S) : 77.000
+Param 3 (Temp): 21.53 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 25.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 83.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 193.000
+Param 2 (H2S) : 77.000
+Param 3 (Temp): 21.53 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 83.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 193.000
+Param 2 (H2S) : 82.000
+Param 3 (Temp): 21.53 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 44.000
+Param 2 (H2S) : 22.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 83.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 209.000
+Param 2 (H2S) : 82.000
+Param 3 (Temp): 21.53 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.36 *C
+Param 4 (Hum) : 83.47 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 209.000
+Param 2 (H2S) : 82.000
+Param 3 (Temp): 21.52 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 36.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 84.48 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 225.000
+Param 2 (H2S) : 82.000
+Param 3 (Temp): 21.52 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 31.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 84.48 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 225.000
+Param 2 (H2S) : 82.000
+Param 3 (Temp): 21.52 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 31.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 84.48 %
+Param 5 (Wind): 6.06 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 225.000
+Param 2 (H2S) : 85.000
+Param 3 (Temp): 21.52 *C
+Param 4 (Hum) : 80.66 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 31.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.33 *C
+Param 4 (Hum) : 84.48 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 230.000
+Param 2 (H2S) : 86.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 81.56 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 26.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.22 *C
+Param 4 (Hum) : 84.92 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 20.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.22 *C
+Param 4 (Hum) : 84.92 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 241.000
+Param 2 (H2S) : 85.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 81.56 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 20.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.22 *C
+Param 4 (Hum) : 84.92 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 264.000
+Param 2 (H2S) : 102.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 81.56 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 18.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.22 *C
+Param 4 (Hum) : 84.92 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 335.000
+Param 2 (H2S) : 152.000
+Param 3 (Temp): 21.49 *C
+Param 4 (Hum) : 82.16 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 18.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.14 *C
+Param 4 (Hum) : 85.62 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 335.000
+Param 2 (H2S) : 201.000
+Param 3 (Temp): 21.49 *C
+Param 4 (Hum) : 82.16 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 18.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.14 *C
+Param 4 (Hum) : 85.62 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 10.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 413.000
+Param 2 (H2S) : 201.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 82.27 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 20.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.03 *C
+Param 4 (Hum) : 88.17 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 516.000
+Param 2 (H2S) : 263.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 82.27 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 26.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.03 *C
+Param 4 (Hum) : 88.17 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 605.000
+Param 2 (H2S) : 319.000
+Param 3 (Temp): 21.50 *C
+Param 4 (Hum) : 82.27 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 26.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.03 *C
+Param 4 (Hum) : 88.17 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 605.000
+Param 2 (H2S) : 368.000
+Param 3 (Temp): 21.48 *C
+Param 4 (Hum) : 82.50 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 26.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.06 *C
+Param 4 (Hum) : 88.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 11.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 665.000
+Param 2 (H2S) : 390.000
+Param 3 (Temp): 21.48 *C
+Param 4 (Hum) : 82.50 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 28.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.06 *C
+Param 4 (Hum) : 88.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.25 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 28.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.06 *C
+Param 4 (Hum) : 88.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -77.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 683.000
+Param 2 (H2S) : 373.000
+Param 3 (Temp): 21.49 *C
+Param 4 (Hum) : 81.06 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -72.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 683.000
+Param 2 (H2S) : 373.000
+Param 3 (Temp): 21.49 *C
+Param 4 (Hum) : 81.06 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 28.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.06 *C
+Param 4 (Hum) : 88.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -76.00 dBm
+SNR           : 11.00 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 657.000
+Param 2 (H2S) : 316.000
+Param 3 (Temp): 21.49 *C
+Param 4 (Hum) : 81.06 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 28.000
+Param 2 (H2S) : 19.000
+Param 3 (Temp): 20.06 *C
+Param 4 (Hum) : 88.37 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -73.00 dBm
+SNR           : 6.75 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 657.000
+Param 2 (H2S) : 267.000
+Param 3 (Temp): 21.49 *C
+Param 4 (Hum) : 80.56 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 11.50 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+[SX1262-RX] Error: CRC mismatch
+[SX1262-RX] Error: CRC mismatch
+
+----- DATA DITERIMA -----
+Dari Node   : 56
+Param 1 (SO2) : 28.000
+Param 2 (H2S) : 18.000
+Param 3 (Temp): 20.07 *C
+Param 4 (Hum) : 87.77 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -75.00 dBm
+SNR           : -2.50 dB
+[ALOHA] Mengirim ACK ke Node 56... Sukses.
+-----------------------
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 495.000
+Param 2 (H2S) : 148.000
+Param 3 (Temp): 21.42 *C
+Param 4 (Hum) : 82.40 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.75 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+[SX1262-RX] Error: CRC mismatch
+[SX1262-RX] Error: CRC mismatch
+[SX1262-RX] Error: CRC mismatch
+[SX1262-RX] Error: CRC mismatch
+[SX1262-RX] Error: CRC mismatch
+
+----- DATA DITERIMA -----
+Dari Node   : 76
+Param 1 (SO2) : 275.000
+Param 2 (H2S) : 79.000
+Param 3 (Temp): 21.18 *C
+Param 4 (Hum) : 85.85 %
+Param 5 (Wind): 0.00 kph
+Param 6       : 0.00
+Param 7       : 0.00
+Param 8       : 0.00
+RSSI          : -71.00 dBm
+SNR           : 10.00 dB
+[ALOHA] Mengirim ACK ke Node 76... Sukses.
+-----------------------
+[SX1262-RX] Error: CRC mismatch
+[SX1262-RX] Error: CRC mismatch
